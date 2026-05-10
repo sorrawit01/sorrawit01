@@ -1,3 +1,8 @@
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Sorrawit Hawangju
+==========================================================================================================================================
+
+Website development and programming.
+
 # 💫 About Me:
 "Aspiring Full-stack Developer specializing in both web and mobile platforms. Proficient in building responsive web applications using TypeScript, Node.js, Next.js, and CSS, alongside cross-platform mobile development with Flutter and React Native. A fast learner and proactive problem-solver eager to write clean code and contribute to a professional team."
 
