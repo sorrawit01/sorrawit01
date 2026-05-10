@@ -5,7 +5,7 @@ Website development and programming.
 ------------------------------------
 
 * 🌍  I'm based in Bangkok
-* ✉️  You can contact me at [boobellx123@gmail.com](mailto:boobellx123@gmail.com)
+* ✉️  You can contact me at [s6652410015@sau.ac.th](mailto:s6652410015@sau.ac.th)
 * 🧠  I'm currently learning ReactJS, NextJS, Typescript, Python, Css,
 
 # 💫 About Me:
