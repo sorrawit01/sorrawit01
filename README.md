@@ -2,6 +2,11 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 ==========================================================================================================================================
 
 Website development and programming.
+------------------------------------
+
+* 🌍  I'm based in Bangkok
+* ✉️  You can contact me at [boobellx123@gmail.com](mailto:boobellx123@gmail.com)
+* 🧠  I'm currently learning ReactJS, NextJS, Typescript, Python, Css,
 
 # 💫 About Me:
 "Aspiring Full-stack Developer specializing in both web and mobile platforms. Proficient in building responsive web applications using TypeScript, Node.js, Next.js, and CSS, alongside cross-platform mobile development with Flutter and React Native. A fast learner and proactive problem-solver eager to write clean code and contribute to a professional team."
